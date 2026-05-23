@@ -1,0 +1,43 @@
+{
+  "creators": {
+    "Zoro BG": {
+      "bio": "Owner officiel de BGMods. Créateur vérifié avec FX premium.",
+      "verified": true,
+      "role": "Owner",
+      "panel": true,
+      "avatar": "",
+      "followers": 0,
+      "nitro": true,
+      "bg": "#122033",
+      "ring": "#57f06a",
+      "text": "#ffffff",
+      "fx": "#a66bff"
+    }
+  },
+  "mods": [
+    {
+      "id": 1,
+      "name": "Fresh Animations",
+      "creator": "Zoro BG",
+      "type": "Resource Packs",
+      "edition": "Java & Bedrock",
+      "version": "1.21.1",
+      "updated": "2026-05-23",
+      "size": "12.4 MB",
+      "license": "Custom License",
+      "short": "Animations dynamiques pour rendre Minecraft plus vivant.",
+      "long": "Ce pack rend le jeu plus immersif avec des animations, un style vanilla-friendly et une compatibilité OptiFine/EMF.",
+      "downloads": 0,
+      "image": "",
+      "gallery": "",
+      "fileName": "",
+      "fileUrl": "",
+      "descStyle": "big grad",
+      "tags": "16x, Animated, Safe",
+      "scan": "Vérifié",
+      "safeMsg": "Fichier vérifié localement",
+      "visible": "Public",
+      "note": ""
+    }
+  ]
+}
